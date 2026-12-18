@@ -1,5 +1,9 @@
 # FightLab – Your Personal MMA Coach
 
+## Live Website
+
+[Open FightLab – Your Personal MMA Coach](https://fightlab-your-personal-mma-coach-1036071513125.asia-east1.run.app/)
+
 FightLab is a personal, safety-conscious MMA training web application built with **React, TypeScript, Tailwind CSS, Vite, Recharts, Zod, IndexedDB**, and the official **`@google/genai`** SDK running strictly server-side.
 
 It is designed for complete beginners training at home with minimal equipment (exercise mat + skipping rope), prioritizing **Muay Thai, boxing, kickboxing, and MMA striking fundamentals**, paired with **wrestling stance, level changes, and solo grappling foundations**.
