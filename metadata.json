@@ -1,0 +1,6 @@
+{
+  "name": "FightLab – Your Personal MMA Coach",
+  "description": "A personal, safety-conscious MMA training system with adaptive plans, animated exercise demonstrations, progress tracking, nutrition guidance, and a Gemini-powered voice & text AI coach.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
